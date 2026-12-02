@@ -17,7 +17,7 @@ import com.pebbles_boon.metalrender.performance.AdaptiveResolutionController;
 import com.pebbles_boon.metalrender.render.chunk.CustomChunkMesher;
 import com.pebbles_boon.metalrender.render.far.FarTerrainManager;
 import com.pebbles_boon.metalrender.render.lod.LodPolicy;
-import com.pebbles_boon.metalrender.sodium.backend.MeshShaderBackend;
+import com.pebbles_boon.metalrender.MetalMixins.backend.MeshShaderBackend;
 import com.pebbles_boon.metalrender.performance.BuildBudgetEstimator;
 import com.pebbles_boon.metalrender.performance.PerformanceController;
 import com.pebbles_boon.metalrender.performance.MetalRenderProfiler;
@@ -1124,7 +1124,7 @@ public class MetalWorldRenderer {
 
     private void runBackendDraw(com.mojang.renderpearl.api.commands.RenderPass pass, String label,
             ExternalDraw draw) {
-        Object backend = ((com.pebbles_boon.metalrender.sodium.mixins.accessor.RenderPassAccessor) (Object) pass)
+        Object backend = ((com.pebbles_boon.metalrender.MetalMixins.mixins.accessor.RenderPassAccessor) (Object) pass)
                 .metalrender$getBackend();
         if (!(backend instanceof com.pebbles_boon.metalrender.backend.metal.MetalRenderPassBackend metalPass)) {
             return;

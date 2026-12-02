@@ -6,7 +6,7 @@ import com.pebbles_boon.metalrender.backend.metal.MetalTexture;
 import com.pebbles_boon.metalrender.nativebridge.NativeBridge;
 import com.pebbles_boon.metalrender.config.MetalRenderConfig;
 import com.pebbles_boon.metalrender.performance.MetalRenderProfiler;
-import com.pebbles_boon.metalrender.sodium.mixins.accessor.TextureAtlasAccessor;
+import com.pebbles_boon.metalrender.MetalMixins.mixins.accessor.TextureAtlasAccessor;
 import com.pebbles_boon.metalrender.util.MetalLogger;
 import java.nio.ByteBuffer;
 import net.minecraft.client.Minecraft;
